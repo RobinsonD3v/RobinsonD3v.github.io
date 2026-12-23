@@ -1,16 +1,76 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<title>portfolio</title>
-	<script type="text/javascript">
-        setTimeout(function() {
-            window.location.href = "/home/";
-        }, 0);
-    </script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Robinson Lothe — engineering student at ENSEEIHT, interested in computer systems and networking.">
+  <title>Robinson Lothe</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --background: #fafafa;
+      --text: #20232a;
+      --muted: #565e6b;
+      --accent: #244e9b;
+      --line: #dce0e7;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .page { width: min(100% - 48px, 850px); margin-inline: auto; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-block: 70px; }
+    .profile { display: grid; grid-template-columns: minmax(0, 1fr) 205px; gap: 65px; align-items: start; }
+    .eyebrow { color: var(--muted); font-size: .79rem; letter-spacing: .13em; text-transform: uppercase; font-weight: 600; margin: 0 0 15px; }
+    h1 { font-size: clamp(2.5rem, 6vw, 3.8rem); line-height: 1.08; letter-spacing: -.055em; font-weight: 680; margin: 0 0 12px; }
+    .subtitle { font-size: 1.12rem; margin: 0 0 28px; color: var(--muted); line-height: 1.5; }
+    .intro, .availability { max-width: 55ch; margin: 0 0 16px; }
+    .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px; background: #e7eaf0; display: block; margin-top: 5px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 30px; }
+    .button { display: inline-flex; gap: 16px; align-items: center; padding: 11px 18px; border-radius: 5px; background: var(--accent); color: #fff; text-decoration: none; font-size: .94rem; font-weight: 600; }
+    .button:hover { background: #183c7c; }
+    a:focus-visible { outline: 3px solid #769bf1; outline-offset: 4px; }
+    .contact { color: var(--muted); font-size: .86rem; }
+    .status { border-top: 1px solid var(--line); margin-top: 54px; padding-top: 23px; color: var(--muted); font-size: .9rem; max-width: 100%; }
+    .status p { margin: 0; }
+    .status strong { color: var(--text); font-weight: 600; }
+    .status-title { display: flex; align-items: center; gap: 9px; margin-bottom: 5px !important; }
+    .status-dot { height: 7px; width: 7px; border-radius: 50%; background: #69758b; flex: none; }
+    @media (max-width: 640px) {
+      .page { width: calc(100% - 40px); min-height: auto; padding-block: 40px; }
+      .profile { display: flex; flex-direction: column-reverse; gap: 25px; }
+      .portrait { width: 130px; margin: 0; }
+      .subtitle { margin-bottom: 22px; }
+      .status { margin-top: 40px; }
+    }
+  </style>
 </head>
 <body>
-	<a href="/home/">click here to go /home</a>
+  <main class="page">
+    <section class="profile" aria-labelledby="name">
+      <div>
+        <p class="eyebrow">Toulouse, France</p>
+        <h1 id="name">Robinson Lothe</h1>
+        <p class="subtitle">Engineering student at Toulouse INP – ENSEEIHT<br>Computer science and networks</p>
+        <p class="intro">I'm a second-year engineering student with a particular interest in computer systems, low-level programming, networking and distributed systems. I enjoy understanding how things work and exploring technical problems through hands-on projects.</p>
+        <p class="availability">I'm currently looking for an international research internship for summer 2027, from mid-June to early September.</p>
+        <div class="actions">
+          <!-- Place your new English CV beside index.html and name it cv.pdf. -->
+          <a class="button" href="cv.pdf">View my CV <span aria-hidden="true">↗</span></a>
+          <!-- Optional: replace the contact note below with a mailto link to your professional email. -->
+          <span class="contact">Contact details in my CV.</span>
+        </div>
+      </div>
+      <!-- Place your new portrait beside index.html and name it portrait.jpg. -->
+      <img class="portrait" src="portrait.jpg" alt="Portrait of Robinson Lothe" width="205" height="256">
+    </section>
+    <footer class="status">
+      <p class="status-title"><span class="status-dot" aria-hidden="true"></span><strong>Website redesign in progress</strong></p>
+      <p>My full portfolio is currently being rebuilt. In the meantime, you can find a short introduction and my CV on this page.</p>
+    </footer>
+  </main>
 </body>
 </html>
