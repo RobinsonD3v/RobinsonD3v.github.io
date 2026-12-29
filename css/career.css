@@ -1,0 +1,503 @@
+/* Career & PPP — extends the shared theme. */
+
+.career-page {
+  padding-top: clamp(44px, 6vw, 75px);
+}
+
+.career-page-heading {
+  margin-bottom: clamp(44px, 5vw, 64px);
+}
+
+.career-page-heading h1 {
+  font-size: clamp(2.9rem, 5.2vw, 4.65rem);
+  line-height: 1.06;
+  margin: 0;
+}
+
+.career-section {
+  margin-bottom: clamp(48px, 5.5vw, 76px);
+  scroll-margin-top: 24px;
+}
+
+.career-section > .section-header {
+  align-items: baseline;
+  padding-bottom: 20px;
+  margin: 0 0 24px;
+  border-bottom: 1px solid var(--line);
+}
+
+.career-copy {
+  max-width: 90ch;
+}
+
+.career-copy p,
+.ppp-roadmap p:not(.career-meta),
+.ppp-mobility p:not(.career-meta) {
+  margin: 0 0 15px;
+  line-height: 1.72;
+}
+
+.career-copy p:last-child,
+.ppp-roadmap p:last-child,
+.ppp-mobility p:last-child {
+  margin-bottom: 0;
+}
+
+.career-copy h3,
+.career-experience h3,
+.ppp-directions h3,
+.ppp-roadmap h3,
+.ppp-mobility h3,
+.ppp-subsection h3 {
+  font-family: var(--display-font);
+  font-weight: 400;
+  font-size: 1.48rem;
+  line-height: 1.24;
+  letter-spacing: -.025em;
+  margin: 0 0 9px;
+}
+
+.career-copy h3:not(:first-child) {
+  margin-top: 25px;
+}
+
+.career-meta {
+  color: var(--muted);
+  font-size: .86rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.career-link {
+  display: inline-block;
+  margin: 4px 20px 4px 0;
+  font-size: .92rem;
+  font-weight: 600;
+}
+
+.internship-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(210px, .75fr);
+  align-items: center;
+  gap: clamp(30px, 5vw, 66px);
+}
+
+.internship-dates {
+  border-left: 1px solid var(--line);
+  padding-left: 25px;
+}
+
+.internship-dates strong {
+  display: block;
+  color: var(--navy);
+  font-family: var(--display-font);
+  font-size: 1.8rem;
+  font-weight: 400;
+  line-height: 1.2;
+  margin-bottom: 8px;
+}
+
+.internship-dates span,
+.internship-dates a {
+  display: block;
+  font-size: .93rem;
+}
+
+.internship-dates a {
+  margin-top: 13px;
+  font-weight: 600;
+}
+
+.career-experience {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.6fr);
+  align-items: start;
+  gap: clamp(22px, 4vw, 52px);
+  padding: 18px 0;
+}
+
+.career-experience:first-child {
+  padding-top: 0;
+}
+
+.career-experience + .career-experience {
+  border-top: 1px solid var(--line);
+}
+
+.career-experience h3 {
+  margin-bottom: 5px;
+}
+
+.career-experience > p {
+  margin: 0;
+  max-width: 76ch;
+}
+
+.career-cv-links {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 23px;
+}
+
+/* French academic appendix: document-like layout with a simple contents menu. */
+
+.ppp-heading {
+  margin-bottom: 30px;
+}
+
+.ppp-heading h1 {
+  margin: 12px 0;
+  max-width: 22ch;
+}
+
+.ppp-back {
+  font-size: .86rem;
+}
+
+.ppp-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  padding: 13px 0;
+  margin-bottom: clamp(38px, 4vw, 56px);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.ppp-nav a {
+  color: var(--navy);
+  font-size: .88rem;
+  text-decoration: none;
+  padding: 4px 0;
+}
+
+.ppp-nav a:hover,
+.ppp-nav a:focus-visible {
+  text-decoration: underline;
+}
+
+.ppp-directions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 48px);
+  margin: 30px 0 18px;
+}
+
+.ppp-directions p {
+  margin: 0;
+  line-height: 1.65;
+  font-size: .96rem;
+}
+
+.market-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(30px, 5vw, 60px);
+  padding: 20px 0 18px;
+  margin: 18px 0 8px;
+  max-width: 850px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.market-metrics dt {
+  color: var(--blue);
+  font-family: var(--display-font);
+  font-size: clamp(2.35rem, 4.7vw, 3.75rem);
+  line-height: 1.1;
+}
+
+.market-metrics dd {
+  margin: 8px 0 0;
+  color: var(--ink);
+  font-size: .94rem;
+  max-width: 35ch;
+}
+
+.ppp-source,
+.ppp-note {
+  color: var(--muted);
+  font-size: .83rem;
+  line-height: 1.6;
+  max-width: 100ch;
+  margin: 10px 0 18px;
+}
+
+.ppp-subsection {
+  margin-top: 30px;
+}
+
+.ppp-offers {
+  margin: 16px 0 22px;
+}
+
+.ppp-offers article {
+  display: grid;
+  grid-template-columns: minmax(0, .9fr) minmax(0, 1.5fr);
+  gap: clamp(20px, 4vw, 50px);
+  padding: 18px 0;
+  border-top: 1px solid var(--line);
+}
+
+.ppp-offers article h4 {
+  font-family: var(--display-font);
+  font-size: 1.18rem;
+  font-weight: 400;
+  color: var(--navy);
+  line-height: 1.28;
+  margin: 0 0 6px;
+}
+
+.ppp-offers article div > p:not(.career-meta) {
+  margin: 0 0 8px;
+  line-height: 1.65;
+}
+
+/* Application tracking — horizontal scroll on narrow screens. */
+.ppp-applications {
+  margin: 24px 0 12px;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.ppp-applications table {
+  width: 100%;
+  min-width: 720px;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: .92rem;
+  line-height: 1.55;
+}
+
+.ppp-applications caption {
+  text-align: left;
+  font-family: var(--display-font);
+  font-size: 1.2rem;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.ppp-applications th,
+.ppp-applications td {
+  padding: 14px 18px 14px 0;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+
+.ppp-applications thead th {
+  color: var(--navy);
+  font-size: .85rem;
+  border-top: 1px solid var(--line);
+}
+
+.ppp-applications tbody th {
+  font-weight: 600;
+  min-width: 180px;
+}
+
+.ppp-applications td:first-child {
+  white-space: nowrap;
+}
+
+.ppp-applications td:last-child {
+  min-width: 135px;
+}
+
+.ppp-applications th:last-child,
+.ppp-applications td:last-child {
+  padding-right: 0;
+}
+
+.ppp-roadmap {
+  border-left: 1px solid var(--line);
+  padding-left: 22px;
+  max-width: 90ch;
+}
+
+.ppp-roadmap article {
+  position: relative;
+  padding-bottom: 25px;
+}
+
+.ppp-roadmap article:last-child {
+  padding-bottom: 0;
+}
+
+.ppp-roadmap article::before {
+  content: "";
+  position: absolute;
+  top: .38em;
+  left: -26px;
+  width: 7px;
+  height: 7px;
+  background: var(--blue);
+  border-radius: 50%;
+}
+
+.ppp-roadmap h3,
+.ppp-mobility h3 {
+  margin-top: 6px;
+}
+
+.ppp-mobility {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 5vw, 60px);
+}
+
+.ppp-documents {
+  max-width: 920px;
+}
+
+.ppp-documents > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px 24px;
+  flex-wrap: wrap;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ppp-documents > div:first-child {
+  padding-top: 0;
+}
+
+.ppp-documents a {
+  font-weight: 600;
+  font-size: .9rem;
+}
+
+@media (max-width: 820px) {
+  .internship-layout,
+  .ppp-directions,
+  .ppp-mobility {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+}
+
+@media (max-width: 680px) {
+  .career-page {
+    padding-top: 38px;
+  }
+
+  .career-page-heading {
+    margin-bottom: 34px;
+  }
+
+  .career-page-heading h1 {
+    font-size: clamp(2.6rem, 9.5vw, 3.9rem);
+  }
+
+  .career-section > .section-header {
+    align-items: flex-start;
+    gap: 9px;
+    padding-bottom: 15px;
+    margin-bottom: 20px;
+  }
+
+  .career-experience,
+  .ppp-offers article {
+    grid-template-columns: 1fr;
+    gap: 11px;
+  }
+
+  .market-metrics {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .ppp-nav {
+    gap: 5px 16px;
+  }
+
+  .ppp-roadmap {
+    padding-left: 18px;
+  }
+
+  .ppp-roadmap article::before {
+    left: -22px;
+  }
+}
+
+/* PPP additions — scoped to the academic appendix. */
+.ppp-intro {
+  max-width: 62ch;
+  font-size: clamp(1.05rem, 1.6vw, 1.22rem);
+  line-height: 1.55;
+  margin: 20px 0 0;
+  color: var(--navy);
+}
+
+.ppp-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin: 20px 0;
+  padding: 18px 0;
+  border-block: 1px solid var(--line);
+}
+
+.ppp-options > div + div {
+  padding-left: 24px;
+  border-left: 1px solid var(--line);
+}
+
+.ppp-options dt {
+  color: var(--navy);
+  font-weight: 650;
+  margin-bottom: 8px;
+}
+
+.ppp-options dd {
+  margin: 0;
+  line-height: 1.65;
+}
+
+@media (max-width: 680px) {
+  .ppp-options {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .ppp-options > div + div {
+    padding: 16px 0 0;
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+}
+
+.ppp-details {
+  max-width: 920px;
+  margin: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.ppp-details summary {
+  padding: 10px 0 16px;
+  cursor: pointer;
+  color: var(--navy);
+  font-weight: 600;
+}
+
+.ppp-details .career-copy {
+  padding: 4px 0 24px;
+}
+
+.ppp-details summary:focus-visible,
+.ppp-applications:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}
+
+.ppp-documents .career-meta {
+  margin: 4px 0 0;
+}
+
+.ppp-offers article,
+#candidature-exemple,
+#bilan-nepal {
+  scroll-margin-top: 24px;
+}

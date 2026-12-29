@@ -3,74 +3,115 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Robinson Lothe — engineering student at ENSEEIHT, interested in computer systems and networking.">
+  <meta name="description" content="Robinson Lothe engineering student at Toulouse INP ENSEEIHT, exploring computer architectures, systems and networks.">
+  <meta name="theme-color" content="#F2EFE7">
   <title>Robinson Lothe</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --background: #fafafa;
-      --text: #20232a;
-      --muted: #565e6b;
-      --accent: #244e9b;
-      --line: #dce0e7;
-    }
-    *, *::before, *::after { box-sizing: border-box; }
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font: 16px/1.65 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      -webkit-font-smoothing: antialiased;
-    }
-    .page { width: min(100% - 48px, 850px); margin-inline: auto; min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding-block: 70px; }
-    .profile { display: grid; grid-template-columns: minmax(0, 1fr) 205px; gap: 65px; align-items: start; }
-    .eyebrow { color: var(--muted); font-size: .79rem; letter-spacing: .13em; text-transform: uppercase; font-weight: 600; margin: 0 0 15px; }
-    h1 { font-size: clamp(2.5rem, 6vw, 3.8rem); line-height: 1.08; letter-spacing: -.055em; font-weight: 680; margin: 0 0 12px; }
-    .subtitle { font-size: 1.12rem; margin: 0 0 28px; color: var(--muted); line-height: 1.5; }
-    .intro, .availability { max-width: 55ch; margin: 0 0 16px; }
-    .portrait { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 6px; background: #e7eaf0; display: block; margin-top: 5px; }
-    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 22px; margin-top: 30px; }
-    .button { display: inline-flex; gap: 16px; align-items: center; padding: 11px 18px; border-radius: 5px; background: var(--accent); color: #fff; text-decoration: none; font-size: .94rem; font-weight: 600; }
-    .button:hover { background: #183c7c; }
-    a:focus-visible { outline: 3px solid #769bf1; outline-offset: 4px; }
-    .contact { color: var(--muted); font-size: .86rem; }
-    .status { border-top: 1px solid var(--line); margin-top: 54px; padding-top: 23px; color: var(--muted); font-size: .9rem; max-width: 100%; }
-    .status p { margin: 0; }
-    .status strong { color: var(--text); font-weight: 600; }
-    .status-title { display: flex; align-items: center; gap: 9px; margin-bottom: 5px !important; }
-    .status-dot { height: 7px; width: 7px; border-radius: 50%; background: #69758b; flex: none; }
-    @media (max-width: 640px) {
-      .page { width: calc(100% - 40px); min-height: auto; padding-block: 40px; }
-      .profile { display: flex; flex-direction: column-reverse; gap: 25px; }
-      .portrait { width: 130px; margin: 0; }
-      .subtitle { margin-bottom: 22px; }
-      .status { margin-top: 40px; }
-    }
-  </style>
+  <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <main class="page">
-    <section class="profile" aria-labelledby="name">
-      <div>
-        <p class="eyebrow">Toulouse, France</p>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="nav-current" href="index.html" aria-current="page">Home</a>
+        <!-- These sections will become links as their pages are built. -->
+        <a href="engineering/">Engineering</a>
+        <a href="international/">International</a>
+        <a href="engagement/">Engagement</a>
+        <a href="activities/">Activities</a>
+        <a href="career/">Career</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="shell" id="main">
+    <section class="intro" aria-labelledby="name">
+      <div class="intro-copy">
         <h1 id="name">Robinson Lothe</h1>
-        <p class="subtitle">Engineering student at Toulouse INP – ENSEEIHT<br>Computer science and networks</p>
-        <p class="intro">I'm a second-year engineering student with a particular interest in computer systems, low-level programming, networking and distributed systems. I enjoy understanding how things work and exploring technical problems through hands-on projects.</p>
-        <p class="availability">I'm currently looking for an international research internship for summer 2027, from mid-June to early September.</p>
-        <div class="actions">
-          <!-- Place your new English CV beside index.html and name it cv.pdf. -->
-          <a class="button" href="cv.pdf">View my CV <span aria-hidden="true">↗</span></a>
-          <!-- Optional: replace the contact note below with a mailto link to your professional email. -->
-          <span class="contact">Contact details in my CV.</span>
+        <p class="lead">Second-year engineering student at Toulouse INP ENSEEIHT</p>
+        <p class="specialisation">Computer architectures, systems and networks</p>
+        <div class="bio">
+          <p>Curious about how computer systems work beneath the surface, from low-level programming to network protocols and distributed systems. I particularly enjoy turning theoretical ideas into practical projects.</p>
+        </div>
+        <div class="contact-links">
+          <!-- Add your actual CVs and replace the paths if needed. -->
+          <a class="primary-link" href="assets/documents/cv-en.pdf" target="_blank" rel="noopener noreferrer">CV (English)</a>
+          <a class="secondary-link" href="assets/documents/cv-fr.pdf" target="_blank" rel="noopener noreferrer">CV (French)</a>
         </div>
       </div>
-      <!-- Place your new portrait beside index.html and name it portrait.jpg. -->
-      <img class="portrait" src="portrait.jpg" alt="Portrait of Robinson Lothe" width="205" height="256">
+      <figure class="portrait">
+        <div class="portrait-mount">
+          <div class="portrait-placeholder" aria-hidden="true">
+            <span>RL</span>
+            <small>Portrait to be added</small>
+          </div>
+          <img src="assets/images/portrait.jpg" alt="Robinson Lothe" onerror="this.hidden=true">
+        </div>
+      </figure>
     </section>
-    <footer class="status">
-      <p class="status-title"><span class="status-dot" aria-hidden="true"></span><strong>Website redesign in progress</strong></p>
-      <p>My full portfolio is currently being rebuilt. In the meantime, you can find a short introduction and my CV on this page.</p>
-    </footer>
+
+    <section class="availability" aria-labelledby="availability-heading">
+      <div>
+        <h2 id="availability-heading">Looking for a research internship</h2>
+        <p>Computer systems and related fields · International opportunities</p>
+      </div>
+      <p class="availability-date"><strong>Summer 2027</strong><span>Mid-June – early September · 10–12 weeks</span></p>
+    </section>
+
+    <section class="selected" aria-labelledby="selected-heading">
+      <div class="section-header">
+        <h2 id="selected-heading">Selected work</h2>
+      </div>
+      <div class="work-grid">
+        <article class="work-item">
+          <p class="work-category">Mathematical modelling</p>
+          <h3>Optimising a climbing anchor</h3>
+          <p>An independent study of geometry and convex optimisation, applied to the positioning of the master point in a triangulated climbing anchor.</p>
+          <p class="work-meta">Research project (TIPe) · Technical write-up in preparation</p>
+        </article>
+        <article class="work-item">
+          <p class="work-category">Systems programming</p>
+          <h3>Building a Unix shell</h3>
+          <p>A small shell written in C, exploring process execution, Unix signals, redirections and foreground job control.</p>
+          <p class="work-meta">Academic project</p>
+        </article>
+        <article class="work-item">
+          <p class="work-category">International & civic engagement</p>
+          <h3>Team Nepal</h3>
+          <p>Co-founding a student-led solidarity initiative and spending six weeks working alongside a school community in Kathmandu Valley.</p>
+          <p class="work-meta">Nepal · Summer 2026</p>
+        </article>
+      </div>
+    </section>
+    <section class="beyond" aria-labelledby="beyond-heading">
+      <div class="section-header">
+        <h2 id="beyond-heading">Beyond engineering</h2>
+      </div>
+      <div class="beyond-content">
+        <p>Outside engineering, photography and climbing are two of my main interests. I enjoy both digital and film photography, from documenting my travels to covering student events with Photo7. Climbing is an important part of my everyday life, both indoors and outdoors, alongside my interest in mountains and mountaineering.</p>
+      </div>
+    </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="shell">
+      <div class="footer-main">
+        <div class="footer-identity">
+          <strong>Robinson Lothe</strong>
+          <span>Toulouse, France</span>
+        </div>
+        <nav class="footer-links" aria-label="Contact and professional profiles">
+          <!-- Check these contact links before publication. -->
+          <a href="mailto:robinson.lothe@etu.inp-n7.fr" target="_blank" rel="noopener noreferrer">Email</a>
+          <a href="https://www.linkedin.com/in/robinson-lothe-678b76386" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="https://github.com/robinsond3v" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </nav>
+      </div>
+      <div class="footer-layout">
+        <span>© 2026 Robinson Lothe</span>
+        <a class="footer-ppp" href="career/ppp/">PPP Career Project</a>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>

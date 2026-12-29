@@ -1,0 +1,342 @@
+/* Activities — uses the colours, typography, navigation and footer in main.css. */
+
+.activity-page {
+  max-width: var(--page-width);
+  padding-top: clamp(44px, 6vw, 75px);
+}
+
+.activity-page-heading {
+  margin-bottom: clamp(44px, 5vw, 64px);
+}
+
+.activity-page-heading h1 {
+  font-size: clamp(2.9rem, 5.2vw, 4.65rem);
+  margin: 0;
+  line-height: 1.06;
+}
+
+.activity-section {
+  margin-bottom: clamp(62px, 7.8vw, 104px);
+}
+
+.activity-section > .section-header {
+  margin-bottom: 0;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.climbing-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(210px, 29vw, 350px);
+  align-items: center;
+  gap: clamp(28px, 6vw, 75px);
+  padding-top: 25px;
+}
+
+.climbing-copy {
+  max-width: 59ch;
+}
+
+.climbing-copy p {
+  margin: 0 0 15px;
+}
+
+.climbing-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.climbing-photo {
+  margin: 0;
+}
+
+/* The climbing image is vertical, and retains the original framing. */
+.climbing-photo .activity-image {
+  aspect-ratio: 3 / 4;
+  background: var(--surface);
+}
+
+.climbing-photo img {
+  object-fit: contain;
+}
+
+.activity-image {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: #E1E6EA;
+  aspect-ratio: 4 / 3;
+}
+
+.activity-image img {
+  display: block;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.activity-image img[hidden] {
+  display: none;
+}
+
+.image-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: var(--slate);
+  font-size: .88rem;
+  padding: 18px;
+  text-align: center;
+}
+
+.climbing-photo figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: .82rem;
+}
+
+.photography-intro {
+  max-width: 78ch;
+  margin: 27px 0 42px;
+  line-height: 1.75;
+}
+
+/* Keep the featured photo and the three series aligned to the same width. */
+.photography-gallery {
+  width: min(100%, 1080px);
+  margin-inline: auto;
+}
+
+.photo-carousel {
+  width: 100%;
+  margin: 0 0 54px;
+}
+
+.carousel-slide {
+  margin: 0;
+}
+
+.carousel-slide[hidden], .carousel-controls[hidden] {
+  display: none;
+}
+
+/* A neutral mat for a photograph in its natural aspect ratio. */
+.feature-photo {
+  aspect-ratio: 3 / 2;
+  background: var(--surface);
+}
+
+.feature-photo img {
+  object-fit: contain;
+}
+
+.feature-photo .image-placeholder {
+  color: var(--muted);
+}
+
+/* Compact, centred gallery controls. No oversized buttons or toolbar. */
+.carousel-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding-top: 9px;
+}
+
+.photo-index {
+  color: var(--muted);
+  font-size: .82rem;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+  min-width: 42px;
+}
+
+.carousel-controls button {
+  appearance: none;
+  background: transparent;
+  border: none;
+  color: var(--navy);
+  font: inherit;
+  font-size: .87rem;
+  font-weight: 600;
+  min-height: 44px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.carousel-controls button:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.carousel-controls button:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: -2px;
+}
+
+/* Three separate images introducing photographic series. */
+.photo-series {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.8vw, 36px);
+}
+
+.photo-series-item {
+  margin: 0;
+}
+
+.photo-series-item .activity-image {
+  aspect-ratio: 3 / 2;
+}
+
+.photo-series-item figcaption {
+  color: var(--navy);
+  font-family: var(--display-font);
+  font-size: 1.3rem;
+  line-height: 1.3;
+  padding-top: 15px;
+}
+
+.photo-carousel {
+  position: relative;
+  margin-bottom: 76px;
+}
+
+.carousel-controls {
+  position: absolute;
+  inset: 0;
+  display: block;
+  padding: 0;
+  pointer-events: none;
+}
+
+.carousel-controls button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: var(--navy);
+  color: var(--paper);
+  font-size: 2rem;
+  line-height: 1;
+  pointer-events: auto;
+}
+
+.carousel-prev {
+  left: -20px;
+}
+
+.carousel-next {
+  right: -20px;
+}
+
+.carousel-controls button:hover {
+  background: var(--gold);
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.photo-index {
+  position: absolute;
+  bottom: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+@media (max-width: 680px) {
+  .carousel-prev {
+    left: 8px;
+  }
+
+  .carousel-next {
+    right: 8px;
+  }
+
+  .photo-carousel {
+    margin-bottom: 62px;
+  }
+}
+
+@media (max-width: 680px) {
+  .activity-page {
+    padding-top: 38px;
+  }
+
+  .activity-page-heading {
+    margin-bottom: 36px;
+  }
+
+  .activity-page-heading h1 {
+    font-size: clamp(2.7rem, 9.5vw, 3.9rem);
+  }
+
+  .climbing-layout {
+    grid-template-columns: 1fr;
+    gap: 23px;
+  }
+
+  .climbing-photo {
+    width: min(100%, 310px);
+    justify-self: center;
+  }
+
+  .photography-intro {
+    margin: 22px 0 30px;
+  }
+
+  .photo-carousel {
+    margin-bottom: 35px;
+  }
+
+  .feature-photo {
+    aspect-ratio: 3 / 2;
+  }
+
+  .photo-series {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .photo-series-item figcaption {
+    padding-top: 8px;
+  }
+}
+
+.photography-gallery {
+  width: 100%;
+}
+
+.photo-carousel {
+  width: min(calc(100% - 128px), 1000px);
+  margin: 0 auto 100px;
+}
+
+.carousel-prev {
+  left: -60px;
+}
+
+.carousel-next {
+  right: -60px;
+}
+
+@media (max-width: 680px) {
+  .photo-carousel {
+    width: 100%;
+    margin-bottom: 76px;
+  }
+
+  .carousel-prev {
+    left: 8px;
+  }
+
+  .carousel-next {
+    right: 8px;
+  }
+}

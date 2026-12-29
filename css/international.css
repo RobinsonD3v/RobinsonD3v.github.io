@@ -1,0 +1,161 @@
+/* International mobility — extends the shared theme. */
+
+.international-page {
+  padding-top: clamp(44px, 6vw, 75px);
+}
+
+.international-page-heading {
+  margin-bottom: clamp(44px, 5vw, 64px);
+}
+
+.international-page-heading h1 {
+  font-size: clamp(2.9rem, 5.2vw, 4.65rem);
+  line-height: 1.06;
+  margin: 0;
+}
+
+.international-section {
+  margin-bottom: clamp(46px, 6vw, 75px);
+}
+
+.international-section > .section-header {
+  align-items: baseline;
+  padding-bottom: 20px;
+  margin: 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.section-period {
+  margin: 0;
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 500;
+}
+
+.nepal-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) clamp(250px, 33vw, 400px);
+  align-items: start;
+  gap: clamp(35px, 5vw, 64px);
+  padding-top: 25px;
+}
+
+.international-copy {
+  max-width: 77ch;
+}
+
+.international-copy p {
+  margin: 0 0 16px;
+  line-height: 1.75;
+}
+
+.international-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.nepal-photo {
+  margin: 0;
+}
+
+.nepal-photo-frame {
+  position: relative;
+  overflow: hidden;
+  background: #E1E6EA;
+  aspect-ratio: 4 / 3;
+}
+
+.nepal-photo-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.nepal-photo-frame img[hidden] {
+  display: none;
+}
+
+.nepal-photo-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 18px;
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.nepal-photo figcaption {
+  text-align: center;
+  font-size: .82rem;
+  line-height: 1.5;
+  color: var(--muted);
+  margin-top: 9px;
+}
+
+.mobility-copy {
+  padding-top: 25px;
+  max-width: 82ch;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 50px);
+  margin: 0;
+  padding-top: 25px;
+}
+
+.language-grid dt {
+  color: var(--navy);
+  font-family: var(--display-font);
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin-bottom: 7px;
+}
+
+.language-grid dd {
+  margin: 0;
+  color: var(--muted);
+  font-size: .96rem;
+  max-width: 35ch;
+}
+
+@media (max-width: 760px) {
+  .nepal-layout {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .nepal-photo {
+    width: min(100%, 400px);
+  }
+}
+
+@media (max-width: 680px) {
+  .international-page {
+    padding-top: 38px;
+  }
+
+  .international-page-heading {
+    margin-bottom: 36px;
+  }
+
+  .international-page-heading h1 {
+    font-size: clamp(2.7rem, 9.5vw, 3.9rem);
+  }
+
+  .international-section > .section-header {
+    align-items: flex-start;
+    gap: 9px;
+    padding-bottom: 15px;
+  }
+
+  .language-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
